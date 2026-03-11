@@ -1,0 +1,40 @@
+<h1>add new item</h1>
+
+<form method="post" action="http://localhost:8080/data">
+
+    id <input name="id"><br>
+    name <input name="name"><br>
+    price <input name="price"><br>
+    quantity <input name="quantity"><br>
+
+    <input type="submit" value="add it">
+
+</form>
+
+
+<h1>update item</h1>
+
+<form method="post" action="http://localhost:8080/data">
+
+    <input style="display:none" name="method" value="PUT">
+
+    id <input name="id"><br>
+    price <input name="price"><br>
+    quantity <input name="quantity"><br>
+
+    <input type="submit" value="update">
+
+</form>
+
+
+<h1>delete item</h1>
+
+<form method="post" action="http://localhost:8080/data">
+
+    <input style="display:none" name="method" value="DELETE">
+
+    id <input name="id"><br>
+
+    <input type="submit" value="delete">
+
+</form>
